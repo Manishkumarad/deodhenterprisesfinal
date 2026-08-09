@@ -1,6 +1,6 @@
-# Nexus AI Agency Website
+# deodha 
 
-A modern, responsive agency website for Nexus AI - an AI-powered development agency.
+A modern, responsive agency website for deodha - an AI-powered development agency.
 
 ## Features
 

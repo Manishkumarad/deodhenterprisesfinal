@@ -20,6 +20,32 @@ export default function About() {
           <p className="section-sub">We partner with product and engineering leaders to design secure, scalable systems — focusing on measurable business outcomes, resilient architecture, and practical AI automation.</p>
         </div>
 
+        <div className="company-overview mt-10">
+          <div className="overview-card">
+            <div className="overview-icon">👨‍💼</div>
+            <div className="overview-content">
+              <h4 className="overview-title">Founded & Led by Manish Deodha</h4>
+              <p className="overview-desc">Our CEO Manish Deodha brings extensive expertise in digital engineering and AI automation, leading the company with a vision to transform businesses through innovative technology solutions.</p>
+            </div>
+          </div>
+
+          <div className="overview-card">
+            <div className="overview-icon">📍</div>
+            <div className="overview-content">
+              <h4 className="overview-title">Headquartered in Bihar, India</h4>
+              <p className="overview-desc">Proudly rooted in Bihar, we serve clients across India and globally while contributing to the region's growing technology ecosystem and digital transformation.</p>
+            </div>
+          </div>
+
+          <div className="overview-card">
+            <div className="overview-icon">📈</div>
+            <div className="overview-content">
+              <h4 className="overview-title">₹54 Lakhs Valuation in 6 Months</h4>
+              <p className="overview-desc">Achieving remarkable growth with a valuation of ₹54 lakhs within just 6 months, demonstrating our strong market presence and client trust in our delivery capabilities.</p>
+            </div>
+          </div>
+        </div>
+
         <div className="service-cards mt-10">
           <article className="service-card">
             <div className="service-icon">⚙️</div>

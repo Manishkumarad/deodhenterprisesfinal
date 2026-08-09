@@ -15,12 +15,12 @@ import CareersCTA from '../components/CareersCTA'
 import styles from './careers.module.css'
 
 const JOBS = [
-  { id: 'j1', title: 'Full Stack Developer', category: 'IT', country: 'USA', state: 'California', experience: 2, level: 'Mid', desc: 'Work across frontend and backend to ship customer-facing products.' },
-  { id: 'j2', title: 'AI Agent Developer', category: 'IT', country: 'USA', state: 'New York', experience: 3, level: 'Senior', desc: 'Design and implement AI agents and integrations.' },
+  { id: 'j1', title: 'Full Stack Developer', category: 'IT', country: 'India', state: 'Mumbai', experience: 2, level: 'Mid', desc: 'Work across frontend and backend to ship customer-facing products.' },
+  { id: 'j2', title: 'AI Agent Developer', category: 'IT', country: 'India', state: 'Bengaluru', experience: 3, level: 'Senior', desc: 'Design and implement AI agents and integrations.' },
   { id: 'j3', title: 'DevOps Developer', category: 'IT', country: 'India', state: 'Karnataka', experience: 2, level: 'Mid', desc: 'Build CI/CD, infra as code and observability.' },
-  { id: 'j4', title: 'Sales Person', category: 'Non-IT', country: 'USA', state: 'Texas', experience: 2, level: 'Mid', desc: 'Enterprise sales — hunting and closing mid-market accounts.' },
+  { id: 'j4', title: 'Sales Person', category: 'Non-IT', country: 'India', state: 'Patna', experience: 2, level: 'Mid', desc: 'Enterprise sales — hunting and closing mid-market accounts.' },
   { id: 'j5', title: 'Manager', category: 'Non-IT', country: 'India', state: 'Maharashtra', experience: 5, level: 'Senior', desc: 'Lead cross-functional teams and delivery.' },
-  { id: 'j6', title: 'Frontend Developer', category: 'IT', country: 'USA', state: 'California', experience: 2, level: 'Mid', desc: 'Rich UI engineering with modern frameworks.' }
+  { id: 'j6', title: 'Frontend Developer', category: 'IT', country: 'India', state: 'Bengaluru', experience: 2, level: 'Mid', desc: 'Rich UI engineering with modern frameworks.' }
 ]
 
 export default function CareersPage(){
